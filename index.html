@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏦 Simple Banking Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏦 Simple Banking Application</h1>
+
+    <!-- Account creation + login -->
+    <div class="form-group">
+      <input type="text" id="accountName" placeholder="Enter account holder name">
+      <button onclick="createAccount()">Create Account</button>
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Banking section (hidden until login) -->
+    <div id="bankSection" style="display:none;">
+      <h3 id="welcome"></h3>
+      <p>💰 Balance: ₹<span id="balance">0</span></p>
+
+      <div class="form-group">
+        <input type="number" id="amount" placeholder="Enter amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+      </div>
+
+      <button class="exit-btn" onclick="logout()">Exit Account</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
